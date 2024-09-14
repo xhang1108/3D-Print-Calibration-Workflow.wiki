@@ -15,3 +15,8 @@ Shaping input suggests using an accelerometer instead of printing methods for me
 5.Perform auto-tuning for the Y-axis.
 
 6.Update the configuration
+
+
+### Additional resources
+
+[Klipper Resonance Compensation](https://www.klipper3d.org/Resonance_Compensation.html)
