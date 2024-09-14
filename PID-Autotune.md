@@ -6,8 +6,6 @@
 
 2.Wait for finish
 
-3.Console command: `SAVE_CONFIG`
-
 4.Console command: `PID_CALIBRATE HEATER=heater_bed TARGET=60`
 
 5.Wait for finish
