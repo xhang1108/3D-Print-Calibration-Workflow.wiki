@@ -25,7 +25,7 @@
 
 [Max Flow](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Max-Flow)
 
-[Shaping input](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Shaping-input)
+[Input Shaping](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Input-Shaping)
 
 [Pressure Advance](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Pressure-Advance)
 
