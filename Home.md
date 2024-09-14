@@ -7,6 +7,8 @@ I've restructured the calibration process for 3D printers step by step, includin
 ### Goal
 We know that 3D printing cannot achieve perfection, but we strive to move in that direction rather than away from it.
 
+### Hope
+If you find any errors in my work, please let me know. I chose GitHub because I believe the community here values rational communication.
 
 
 Slowly updating
