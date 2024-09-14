@@ -18,6 +18,10 @@ N(Skew)
 O(Flow)
 
 A-->B
+A-->C
+A-->D
+A-->E
+A-->F
 B-->G
 C-->G
 D-->G
