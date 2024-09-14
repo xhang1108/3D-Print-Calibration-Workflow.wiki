@@ -1,7 +1,36 @@
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+graph TD
+
+A(Frame Inspection)
+B(PID Autotune)
+C(E-Step)
+D(XYZ Step)
+E(Acceleration)
+F(Speed)
+G(Bed Calibration)
+H(Z-Offset)
+I(Max Flow)
+J(Shaping Input)
+K(Pressure Advance)
+L(Temperature)
+M(Retraction)
+N(Skew)
+O(Flow)
+
+A-->B
+B-->G
+C-->G
+D-->G
+E-->G
+F-->G
+G-->H
+H-->I
+I-->J
+I-- Environment unchanged -->K
+J-->K
+K-->L
+L-->M
+M-->N
+M-->O
+    
 ```
