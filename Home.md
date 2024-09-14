@@ -14,3 +14,7 @@ If you find any errors in my work, please let me know.
 I chose GitHub because I believe the community here values rational communication.
 
 Slowly updating
+
+![Last Modified](https://img.shields.io/badge/Last_Modified-15_SEP_2024-blue)
+
+
