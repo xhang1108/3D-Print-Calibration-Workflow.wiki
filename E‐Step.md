@@ -1,3 +1,9 @@
+
+### Prepare
+- **Ruler** or **Caliper**
+- **Tape** or **Marker Pen**
+
+
 ### How to
 
 1. Pull out the Bowden tube
@@ -8,3 +14,4 @@
 
 ### Formula
 $E_{\text{new}} = E_{\text{current}} \times \frac{L_{\text{measured}}}{L_{\text{expected}}}$
+
