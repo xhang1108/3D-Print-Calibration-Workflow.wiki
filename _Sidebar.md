@@ -4,35 +4,35 @@
 ## Flow Chart
 [Simple Chart](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Simple-Chart)
 
-[Ultimate Chart]()
+[Ultimate Chart](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Ultimate-Chart)
 
 ## Calibration
-[Frame Inspection]()
+[Frame Inspection](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Frame-Inspection)
 
-[PID Autotune]()
+[PID Autotune](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/PID-Autotune)
 
-[E-Step]()
+[E-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/_new)
 
-[XYZ-Step]()
+[XYZ-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/XYZ%E2%80%90Step)
 
-[Acceleration]()
+[Acceleration](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Acceleration)
 
-[Speed]()
+[Speed](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Speed)
 
-[Bed Calibrate]()
+[Bed Calibrate](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Bed-Calibrate)
 
-[Z-Offset]()
+[Z-Offset](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Z%E2%80%90Offset)
 
-[Max Flow]()
+[Max Flow](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Max-Flow)
 
-[Shaping input]()
+[Shaping input](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Shaping-input)
 
-[Pressure Advance]()
+[Pressure Advance](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Pressure-Advance)
 
-[Temperature]()
+[Temperature](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Temperature)
 
-[Retraction]()
+[Retraction](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Retraction)
 
-[Flow]()
+[Flow](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Flow)
 
-[Skew]()
+[Skew](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Skew)
