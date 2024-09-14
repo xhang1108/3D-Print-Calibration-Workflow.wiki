@@ -11,7 +11,7 @@
 
 [PID Autotune](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/PID-Autotune)
 
-[E-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/_new)
+[E-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/E%E2%80%90Step)
 
 [XYZ-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/XYZ%E2%80%90Step)
 
