@@ -1,6 +1,9 @@
 ```mermaid
 graph TD
 
+Start((START))
+End((END))
+
 A(Frame Inspection)
 B(PID Autotune)
 C(E-Step)
@@ -16,6 +19,8 @@ L(Temperature)
 M(Retraction)
 N(Skew)
 O(Flow)
+
+Start-->A
 
 A-->B
 A-->C
@@ -36,5 +41,9 @@ K-->L
 L-->M
 M-->N
 M-->O
-    
+
+N-->End
+O-->End
+ 
+
 ```
