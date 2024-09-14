@@ -2,12 +2,12 @@
 
 ### How to
 
-1.Console command: `PID_CALIBRATE HEATER=extruder TARGET=200`
+1. Console command: `PID_CALIBRATE HEATER=extruder TARGET=200`
 
-2.Wait for finish
+2. Wait for finish
 
-4.Console command: `PID_CALIBRATE HEATER=heater_bed TARGET=60`
+4. Console command: `PID_CALIBRATE HEATER=heater_bed TARGET=60`
 
-5.Wait for finish
+5. Wait for finish
 
-6.Console command: `SAVE_CONFIG`
+6. Console command: `SAVE_CONFIG`
