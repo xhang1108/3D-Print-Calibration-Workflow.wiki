@@ -13,6 +13,5 @@ We know that 3D printing cannot achieve perfection, but we strive to move in tha
 If you find any errors in my work, please let me know. 
 I chose GitHub because I believe the community here values rational communication.
 
-- [x] 31
 
 Slowly updating
