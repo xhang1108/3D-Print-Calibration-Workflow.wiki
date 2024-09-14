@@ -1,14 +1,7 @@
 ## [Home]()
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
 
 ## Flow Chart
+[Mermaid](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Flow-Chart)
 
 ## Calibration
 [Frame Inspection]()
