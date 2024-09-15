@@ -15,3 +15,4 @@
 ### Formula
 $E_{\text{new}} = E_{\text{current}} \times \frac{L_{\text{measured}}}{L_{\text{expected}}}$
 
+[E-Step Calculator](https://xhang1108.github.io/3D-Printer-Calculator/)
