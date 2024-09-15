@@ -15,9 +15,7 @@
 
 [XYZ-Step](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/XYZ%E2%80%90Step)
 
-[Acceleration](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Acceleration)
-
-[Speed](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Speed)
+[Acceleration & Speed](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Acceleration)
 
 [Bed Calibrate](https://github.com/xhang1108/3D-Print-Calibration-Workflow/wiki/Bed-Calibrate)
 
